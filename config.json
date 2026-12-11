@@ -107,5 +107,14 @@
   "version": false,
   "reconnectDelayMs": 10000,
   "rotateIntervalMs": 1200000,
-  "switchDelayMs": 3000
+  "switchDelayMs": 3000,
+  "autoSleep": true,
+  "autoSleepOnNight": false,
+  "autoSleepCommand": "!sleep",
+  "autoSleepBedRange": 32,
+  "autoSleepWalkToBed": true,
+  "autoSleepWalkTimeoutMs": 15000,
+  "autoSleepDisconnectMs": 10000,
+  "autoSleepAnnounceInChat": true,
+  "autoSleepGoodMorningMessage": "Good morning!"
 }
